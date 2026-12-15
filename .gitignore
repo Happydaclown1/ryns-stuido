@@ -1,0 +1,13 @@
+# Secrets — never commit these
+.env
+*.key
+*.pem
+*token*
+*password*
+*secret*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
